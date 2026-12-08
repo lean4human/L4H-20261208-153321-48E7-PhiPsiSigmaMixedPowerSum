@@ -9,5 +9,34 @@
   "harness_revision": "e23bd358a985e46c85333ec5d51cdba90b7c58e2",
   "repository": "lean4human/L4H-20261208-153321-48E7-PhiPsiSigmaMixedPowerSum",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "reading": {
+        "en": {
+          "statement": "Write a = φ(n) for Euler’s totient, b = ψ(n) for the Dedekind psi function and c = σ(n) for the sum of the positive divisors of n. For every natural number n ≥ 2 and every natural exponent k ≥ 2, aᵏ(b+c) + bᵏ(a+c) + cᵏ(a+b) ≥ 2(n+1)((n−1)ᵏ + 2n(n+1)^(k−1)).",
+          "title": "Lower bound for the mixed power sum of φ, ψ and σ",
+          "value": "This gives a uniform lower bound for a sum of powered terms multiplied by unpowered pair sums."
+        },
+        "zh": {
+          "statement": "对任意自然数 n ≥ 2 和自然数 k ≥ 2，令 a 为欧拉函数 φ(n)，b 为戴德金 ψ(n)，c 为 n 的正因子和 σ(n)。有 aᵏ(b+c) + bᵏ(a+c) + cᵏ(a+b) ≥ 2(n+1)((n−1)ᵏ + 2n(n+1)^(k−1))。",
+          "title": "φ、ψ、σ 的混合幂和下界",
+          "value": "给出单项取幂、其余两项相加时三个混合乘积之和的下界。"
+        }
+      },
+      "source": {
+        "authors": [
+          "J. Sándor",
+          "K. Gryszka"
+        ],
+        "locator": "§2, p. 2, introductory bound 4 (Mixed power sum)",
+        "path": "README.md",
+        "prior_credit": "Dimitrov credits his earlier papers for low powers in §2. J. Sándor and K. Gryszka, On certain inequalities for φ, ψ, σ and related functions, III (2025) gives the cited bound at Theorem 12, inequality (14).",
+        "revision": "41f798fac6bb4eaf88eaf21a27ae98168951ea5e",
+        "sha256": "c73215a22dec223606d5f70fcfd5367dec4c655a0e71365af8e5b3462de050b5"
+      },
+      "state": "preparing",
+      "target_digest": "0d297f5ef6afe0445d77ae9b54a9274df51027d06e5476dfb7ade9402be15535"
+    }
+  }
 }
