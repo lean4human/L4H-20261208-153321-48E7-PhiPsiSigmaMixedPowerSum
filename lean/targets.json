@@ -24,6 +24,30 @@
           "value": "给出单项取幂、其余两项相加时三个混合乘积之和的下界。"
         }
       },
+      "review": {
+        "boundary_cases": "The bound includes n = 2 and the minimum exponent k = 2. Subtractions in the displayed bound use real arithmetic. The exponent k - 1 is computed in ℕ with k ≥ 2.",
+        "correspondence": {
+          "conclusion": "aᵏ(b+c) + bᵏ(a+c) + cᵏ(a+b) ≥ 2(n+1)((n−1)ᵏ + 2n(n+1)^(k−1)).",
+          "correspondence": "Map n to its real cast N and the three arithmetic functions to a,b,c in source order. The inequality in the Lean conclusion is a ^ k * (b + c) + b ^ k * (a + c) + c ^ k * (a + b) ≥ 2 * (N + 1) * ((N - 1) ^ k + 2 * N * (N + 1) ^ (k - 1)).",
+          "definitions": "The product over n.primeFactors of p^(n.factorization p - 1) * (p + 1) is the prime-power definition of Dedekind psi in §1. ArithmeticFunction.sigma 1 n is the sum of divisors; Nat.totient n is Euler’s totient. Natural values are cast into the reals before forming the bound.",
+          "hypotheses": "For every natural number n ≥ 2 and every natural exponent k ≥ 2.",
+          "reviewer": "site-review-hdfLQZH-pJnP6-Vd-eLNkWtZmg35mt5kACLuPYWwk1U",
+          "scope": "This is the displayed bound recalled in the introduction. Its original proof is attributed to the references above.",
+          "source_statement": "Write a = φ(n) for Euler’s totient, b = ψ(n) for the Dedekind psi function and c = σ(n) for the sum of the positive divisors of n. For every natural number n ≥ 2 and every natural exponent k ≥ 2, aᵏ(b+c) + bᵏ(a+c) + cᵏ(a+b) ≥ 2(n+1)((n−1)ᵏ + 2n(n+1)^(k−1))."
+        },
+        "dependencies": "The product over n.primeFactors of p^(n.factorization p - 1) * (p + 1) is the prime-power definition of Dedekind psi in §1. ArithmeticFunction.sigma 1 n is the sum of divisors; Nat.totient n is Euler’s totient. Natural values are cast into the reals before forming the bound.",
+        "domains": "For every natural number n ≥ 2 and every natural exponent k ≥ 2, Write a = φ(n) for Euler’s totient, b = ψ(n) for the Dedekind psi function and c = σ(n) for the sum of the positive divisors of n.",
+        "evidence": {
+          "audit_sha256": "f930e95f6313c410f9fbe124c716d3feb83de41b066f4e6b0ee998199c5ed061",
+          "owner_pull_request": 1,
+          "proposal_sha256": "c9f9a61b2f3404d27f1dd8ecbce7e8ad3ff6c1154ef70a4a3f4e5d8c78ac6672"
+        },
+        "nonvacuity": "n = 2 gives a = 1, b = 3 and c = 3 and attains the lower bound at the minimum admissible exponent.",
+        "preparer": "site-publication-41f798fac6bb4eaf88eaf21a27ae98168951ea5e",
+        "reviewer": "site-review-hdfLQZH-pJnP6-Vd-eLNkWtZmg35mt5kACLuPYWwk1U",
+        "source_sha256": "c73215a22dec223606d5f70fcfd5367dec4c655a0e71365af8e5b3462de050b5",
+        "target_digest": "0d297f5ef6afe0445d77ae9b54a9274df51027d06e5476dfb7ade9402be15535"
+      },
       "source": {
         "authors": [
           "J. Sándor",
@@ -35,7 +59,7 @@
         "revision": "41f798fac6bb4eaf88eaf21a27ae98168951ea5e",
         "sha256": "c73215a22dec223606d5f70fcfd5367dec4c655a0e71365af8e5b3462de050b5"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "0d297f5ef6afe0445d77ae9b54a9274df51027d06e5476dfb7ade9402be15535"
     }
   }
